@@ -16,5 +16,8 @@
   },
   "dependencies": {
     "puppeteer": "^24.36.1"
+  },
+  "overrides": {
+    "basic-ftp": "^6.2.4"
   }
 }
